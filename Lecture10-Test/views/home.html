@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+    <link rel="stylesheet" href="/output.css" />
+    <style>
+      fieldset {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 10px;
+      }
+      input {
+        margin: 5px;
+        padding: 10px;
+        border-radius: 10px;
+        border: 1px black solid;
+      }
+    </style>
+  </head>
+  <body
+    style="
+      align-items: center;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    "
+  >
+    <header>
+      <h1 class="text-2xl font-bold bg-red-400 p-4 rounded-lg">
+        Welcome to Register your home
+      </h1>
+    </header>
+    <main>
+      <fieldset>
+        <legend>Registered Home Details</legend>
+        <form action="/host/home" method="POST">
+          <input
+            type="text"
+            placeholder="Enter your Home name"
+            name="houseName"
+          />
+          <br />
+          <input
+            type="number"
+            placeholder="No of people you want"
+            name="guestNumber"
+          />
+          <br />
+
+          <input type="submit" />
+        </form>
+      </fieldset>
+    </main>
+  </body>
+</html>
